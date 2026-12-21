@@ -2,7 +2,11 @@ name: Avaliação dos Testes Automatizados
 
 on:
   push:
+    branches:
+      - main
   pull_request:
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
@@ -21,8 +25,10 @@ jobs:
       - name: Instalar dependências
         run: npm install
 
-      - name: Executar testes e verificar cobertura
-        run: npm test -- --coverage
-
+      # Validação estática.
       - name: Verificar formatação com Prettier
         run: npm run format:check
+
+      # Validação dinâmica.
+      - name: Executar testes e verificar cobertura
+        run: npm test -- --coverage
