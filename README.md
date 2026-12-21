@@ -94,7 +94,7 @@ A cobertura será calculada exclusivamente sobre `src/solicitaCartao.js`. O arqu
 Comando para executar os testes e gerar o relatório:
 
 ```bash
-npm test -- --coverage
+npm run coverage
 ```
 
 ## 5. Identificação do grupo

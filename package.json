@@ -5,6 +5,7 @@
   "main": "src/solicitaCartao.js",
   "scripts": {
     "test": "jest",
+    "coverage": "npm test -- --coverage",
     "format:check": "prettier --check \"src/**/*.js\" \"tests/**/*.js\""
   },
   "devDependencies": {
